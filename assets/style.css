@@ -1,0 +1,68 @@
+/* GLOBAL STYLING */
+body{
+    background:#f2f6ff;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* MAIN CARD BOX */
+.auth-card{
+    max-width:450px;
+    margin:60px auto;
+    padding:30px;
+    border-radius:15px;
+    background:white;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* TITLE */
+.title{
+    font-weight:700;
+    color:#2c3e50;
+    text-align:center;
+    margin-bottom:20px;
+}
+
+/* BUTTONS */
+.btn-primary{
+    background:#4e73df;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#2e59d9;
+}
+
+/* NAVBAR */
+.navbar{
+    box-shadow:0 4px 12px rgba(0,0,0,.05);
+}
+
+/* TABLE */
+.table{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead{
+    background:#4e73df;
+    color:white;
+}
+
+/* CONTAINER PADDING */
+.page{
+    margin-top:25px;
+}
+
+/* LINKS */
+a{
+    text-decoration:none;
+}
+
+/* FOOTER SMALL TEXT */
+.small-text{
+    color:gray;
+    font-size:13px;
+    text-align:center;
+    margin-top:10px;
+}
